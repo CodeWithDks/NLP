@@ -20,7 +20,7 @@ Core text preparation and normalization notebooks and mini projects:
 
 ### `Linguistic-foundations/`
 
-Core linguistic analysis and grammatical structure notebooks:
+Core linguistic analysis, grammatical structure notebooks, and pipeline mini projects:
 
 - `1_Morphology.ipynb` — Exploring word formation, morphemes, affixes, and inflectional/derivational structure
 - `2_Syntax.ipynb` — Analyzing sentence structure, constituency, and grammatical rules
@@ -30,6 +30,14 @@ Core linguistic analysis and grammatical structure notebooks:
 - `6_Dependency_Parsing.ipynb` — Modeling grammatical relationships and head-dependent links between words
 - `7_Chunking_(Shallow Parsing).ipynb` — Grouping tokens into non-overlapping syntactic phrases such as noun or verb chunks
 - `8_Word_Sense_Disambiguation_(WSD).ipynb` — Determining the intended sense of polysemous words based on surrounding context
+- `Mini_Project.ipynb` — End-to-end Customer Support Ticket & Review Analyzer integrating text cleaning, tokenization, morphology/lemmatization, POS/NER/chunking/dependency parsing, Word Sense Disambiguation, and semantic routing
+
+### `Text-representation-and-language-modeling/`
+
+Vectorization and statistical text representation notebooks:
+
+- `1_One_Hot_Encoding.ipynb` — Representing tokens and vocabulary terms as sparse binary indicator vectors
+- `2_Bag_of_Words.ipynb` — Converting documents into fixed-length term-frequency vectors ignoring word order
 
 ## Getting Started
 
