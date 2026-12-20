@@ -34,12 +34,14 @@ Core linguistic analysis, grammatical structure notebooks, and pipeline mini pro
 
 ### `Text-representation-and-language-modeling/`
 
-Vectorization, statistical text representation, and feature-weighting notebooks:
+Vectorization, statistical text representation, feature-weighting, and embedding notebooks:
 
 - `1_One_Hot_Encoding.ipynb` — Representing tokens and vocabulary terms as sparse binary indicator vectors
 - `2_Bag_of_Words.ipynb` — Converting documents into fixed-length term-frequency vectors ignoring word order
 - `3_N_grams.ipynb` — Capturing local word sequences and multi-token context (unigrams, bigrams, trigrams)
 - `4_TF_IDF.ipynb` — Weighting terms by corpus-level rarity to highlight discriminative words across documents
+- `5_Word_Embeddings.ipynb` — Mapping tokens into dense continuous vector spaces that capture semantic similarity
+- `6_Word2Vec.ipynb` — Learning distributed word embeddings using CBOW and Skip-gram architectures
 
 ## Getting Started
 
