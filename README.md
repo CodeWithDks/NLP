@@ -42,6 +42,9 @@ Vectorization, statistical text representation, feature-weighting, and embedding
 - `4_TF_IDF.ipynb` — Weighting terms by corpus-level rarity to highlight discriminative words across documents
 - `5_Word_Embeddings.ipynb` — Mapping tokens into dense continuous vector spaces that capture semantic similarity
 - `6_Word2Vec.ipynb` — Learning distributed word embeddings using CBOW and Skip-gram architectures
+- `7_GloVe.ipynb` — Learning word vectors from global co-occurrence statistics using GloVe
+- `8_Sentence_Embeddings.ipynb` — Representing entire sentences as dense vectors for semantic similarity
+- `9_NGram_Language_Models.ipynb` — Estimating sequence probabilities and next-word predictions using N-gram language models
 
 ## Getting Started
 
