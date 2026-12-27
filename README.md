@@ -45,6 +45,7 @@ Vectorization, statistical text representation, feature-weighting, and embedding
 - `7_GloVe.ipynb` — Learning word vectors from global co-occurrence statistics using GloVe
 - `8_Sentence_Embeddings.ipynb` — Representing entire sentences as dense vectors for semantic similarity
 - `9_NGram_Language_Models.ipynb` — Estimating sequence probabilities and next-word predictions using N-gram language models
+- `Mini_Project_FAQ_Search.ipynb` — Semantic FAQ search mini project matching user queries to relevant answers
 
 ## Getting Started
 
