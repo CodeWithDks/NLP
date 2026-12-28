@@ -47,6 +47,13 @@ Vectorization, statistical text representation, feature-weighting, and embedding
 - `9_NGram_Language_Models.ipynb` — Estimating sequence probabilities and next-word predictions using N-gram language models
 - `Mini_Project_FAQ_Search.ipynb` — Semantic FAQ search mini project matching user queries to relevant answers
 
+### `Traditional-NLP-and-machine-learning/`
+
+Classical machine learning and probabilistic NLP notebooks:
+
+- `1_Naive_Bayes.ipynb` — Probabilistic text classification using Naive Bayes models
+- `2_Text_Classification.ipynb` — End-to-end supervised text classification pipeline and evaluation
+
 ## Getting Started
 
 1. Clone the repository:
