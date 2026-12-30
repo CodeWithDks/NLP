@@ -54,6 +54,7 @@ Classical machine learning and probabilistic NLP notebooks:
 - `1_Naive_Bayes.ipynb` — Probabilistic text classification using Naive Bayes models
 - `2_Text_Classification.ipynb` — End-to-end supervised text classification pipeline and evaluation
 - `3_NLP_Evaluation_Metrics.ipynb` — Evaluating NLP models using accuracy, precision, recall, F1-score, and confusion matrices
+- `4_Sentiment_Analysis.ipynb` — Classifying text polarity (positive, negative, neutral) using traditional NLP and machine learning techniques
 ## Getting Started
 
 1. Clone the repository:
