@@ -55,6 +55,7 @@ Classical machine learning and probabilistic NLP notebooks:
 - `2_Text_Classification.ipynb` — End-to-end supervised text classification pipeline and evaluation
 - `3_NLP_Evaluation_Metrics.ipynb` — Evaluating NLP models using accuracy, precision, recall, F1-score, and confusion matrices
 - `4_Sentiment_Analysis.ipynb` — Classifying text polarity (positive, negative, neutral) using traditional NLP and machine learning techniques
+- `5_Text_Similarity.ipynb` — Measuring similarity between text documents using metrics such as cosine similarity and Jaccard similarity
 ## Getting Started
 
 1. Clone the repository:
