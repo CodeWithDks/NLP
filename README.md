@@ -57,6 +57,7 @@ Classical machine learning and probabilistic NLP notebooks:
 - `4_Sentiment_Analysis.ipynb` — Classifying text polarity (positive, negative, neutral) using traditional NLP and machine learning techniques
 - `5_Text_Similarity.ipynb` — Measuring similarity between text documents using metrics such as cosine similarity and Jaccard similarity
 - `6_Keyword_Extraction.ipynb` — Extracting salient keywords and keyphrases from text using statistical and ML approaches
+- `7_HMM.ipynb` — Modeling sequential observations and latent states with Hidden Markov Models (HMM)
 ## Getting Started
 
 1. Clone the repository:
